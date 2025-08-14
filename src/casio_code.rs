@@ -2,7 +2,7 @@ use std::io;
 pub fn casio_code() {
     println!("Welcome To Casio Code");
 
-    println!("Num 1");
+    println!("Num 1? ");
     let mut num_one = String::new();
     io::stdin()
         .read_line(&mut num_one)
@@ -10,7 +10,7 @@ pub fn casio_code() {
 
     let num_one: u32 = num_one.trim().parse().expect("Please type a number");
 
-    println!("Num 2");
+    println!("Num 2? ");
     let mut num_two = String::new();
     io::stdin()
         .read_line(&mut num_two)
@@ -18,6 +18,7 @@ pub fn casio_code() {
 
     let num_two: u32 = num_two.trim().parse().expect("Please type a number");
 
+    println!("Math Operator? ");
     let mut math_command = String::new();
     io::stdin()
         .read_line(&mut math_command)
